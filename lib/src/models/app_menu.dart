@@ -10,6 +10,7 @@ enum AppMenu {
   shipping,
   staff,
   reports,
+  supplier,
   settings,
   profile,
   notifications,
@@ -77,5 +78,10 @@ const List<MenuItemConfig> sidebarMenuItems = [
     menu: AppMenu.settings,
     label: 'Cài đặt',
     icon: Icons.settings_outlined,
+  ),
+  MenuItemConfig(
+    menu: AppMenu.supplier,
+    label: 'Nhà cung cấp',
+    icon: Icons.people_outline,
   ),
 ];
