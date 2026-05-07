@@ -13,6 +13,7 @@ import 'pages/profile_page.dart';
 import 'pages/reports_page.dart';
 import 'pages/settings_page.dart';
 import 'pages/shipping_page.dart';
+import 'pages/supplier_page.dart';
 import 'pages/staff_page.dart';
 import 'pages/units_page.dart';
 import 'services/warehouse_api.dart';
@@ -135,6 +136,7 @@ class _WarehouseAppState extends State<WarehouseApp> {
       AppMenu.shipping => ShippingPage(api: api),
       AppMenu.staff => StaffPage(api: api),
       AppMenu.reports => ReportsPage(api: api),
+      AppMenu.supplier => SupplierPage(api: api),
       AppMenu.settings => SettingsPage(
         api: api,
         onProfileUpdated: (name, email, phone) {
@@ -166,6 +168,7 @@ class _WarehouseAppState extends State<WarehouseApp> {
         api: api,
         onUnreadChanged: (value) => setState(() => unreadNotifications = value),
       ),
+      _ => const Center(child: Text('Trang này đang phát triển')),
     };
   }
 }
